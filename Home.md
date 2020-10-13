@@ -2,8 +2,11 @@
 
 A custom WordPress class for creating theme settings page
 
-**Version:** 2.4.5
+**Wiki:**
 
-**Compatible:** WP 4.5+
+1. [Installation](../../wiki/Installation)
+2. [Getting Started](../../wiki/Getting-Started)
+3. [Fields](../../wiki/Fields)
+4. [Hooks](../../wiki/Hooks)
+5. [GetOption](../../wiki/GetOption)
 
-**Tested:** WP 4.7.3
