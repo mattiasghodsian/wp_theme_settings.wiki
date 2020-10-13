@@ -1,4 +1,4 @@
-# 4. Fields
+# 4. Hooks
 
 Add html or php code before/after tab or table
 
