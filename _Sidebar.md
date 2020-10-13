@@ -1,4 +1,4 @@
-1. [Installation](../../wiki/Installation)
+1. [Installation](../wiki/Installation)
 2. [Getting Started](../../wiki/Getting-Started)
 3. [Fields](../../wiki/Fields)
 4. [Hooks](../../wiki/Hooks)
