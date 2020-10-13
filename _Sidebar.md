@@ -1,5 +1,5 @@
 1. [Installation](https://github.com/mattiasghodsian/wp_theme_settings/wiki/Installation)
 2. [Getting Started](https://github.com/mattiasghodsian/wp_theme_settings/wiki/Getting-Started)
-3. [Fields](https://github.com/mattiasghodsian/wp_theme_settings/wiki/wiki/Fields)
-4. [Hooks](https://github.com/mattiasghodsian/wp_theme_settings/wiki/wiki/Hooks)
-5. [GetOption](https://github.com/mattiasghodsian/wp_theme_settings/wiki/wiki/GetOption)
+3. [Fields](https://github.com/mattiasghodsian/wp_theme_settings/wiki/Fields)
+4. [Hooks](https://github.com/mattiasghodsian/wp_theme_settings/wiki/Hooks)
+5. [GetOption](https://github.com/mattiasghodsian/wp_theme_settings/wiki/GetOption)
